@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Shades | Campus Fashion</title>
+    <meta name="description" content="Explore campus fashion, clothing and IIM Sambalpur merchandise at 10 Shades.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">10 <span>SHADES</span></a>
+        <a href="#payment">Payment</a>
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+
+        <button class="cart-button" onclick="toggleCart()">
+            Bag <span id="cart-count">0</span>
+        </button>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">THE CAMPUS CLOTHING STORE</p>
+
+            <h1>Campus fashion.<br>
+                Your style.<br>
+                <span>Your shades.</span>
+            </h1>
+
+            <p class="hero-description">
+                Your favourite campus fits, merchandise and
+                souvenirs — all in one place.
+            </p>
+
+            <a href="#shop" class="primary-button">
+                Explore Collection →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/hero.jpg"
+                 alt="10 Shades clothing collection"
+                 onerror="this.style.display='none'">
+            <div class="hero-image-placeholder">
+                <span>10 SHADES</span>
+                <p>YOUR CAMPUS STYLE</p>
+            </div>
+        </div>
+    </section>
+   <!-- STORE FEATURES -->
+<section class="feature-strip">
+
+    <div class="feature">
+        <span class="feature-icon">✦</span>
+        <h3>Campus Collection</h3>
+        <p>Fashion and IIM merchandise</p>
+    </div>
+
+    <div class="feature">
+        <span class="feature-icon">♡</span>
+        <h3>Easy Ordering</h3>
+        <p>Convenient WhatsApp enquiries</p>
+    </div>
+
+    <div class="feature">
+        <span class="feature-icon">✧</span>
+        <h3>Campus Delivery</h3>
+        <p>Delivery arrangements available</p>
+    </div>
+
+</section>
+    <!-- Categories -->
+     
+    <section class="categories" id="shop">
+        <div class="section-heading">
+            <p class="eyebrow">FIND YOUR FIT</p>
+            <h2>Shop by category</h2>
+        </div>
+        <div class="search-container">
+    <input
+        type="text"
+        id="product-search"
+        placeholder="Search your favourite fit..."
+        aria-label="Search products"
+    >
+</div>
+        <div class="category-buttons">
+            <button class="category-btn active" onclick="filterProducts('all')">
+                All
+            </button>
+
+            <button class="category-btn" onclick="filterProducts('winter')">
+                Winter Wear
+            </button>
+
+            <button class="category-btn" onclick="filterProducts('tshirts')">
+                T-Shirts
+            </button>
+
+            <button class="category-btn" onclick="filterProducts('merch')">
+                IIM Merch
+            </button>
+
+            <button class="category-btn" onclick="filterProducts('souvenirs')">
+                Souvenirs
+            </button>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+            <!-- Products will be added through JavaScript -->
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <p class="eyebrow">ABOUT THE STORE</p>
+            <h2>Campus essentials,<br>with a little personality.</h2>
+
+            <p>
+                10 Shades brings clothing, campus merchandise
+                and souvenirs closer to the IIM Sambalpur community.
+                Browse the collection, check availability and
+                conveniently connect with the store to place your order.
+            </p>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="section-heading">
+            <p class="eyebrow">GOT QUESTIONS?</p>
+            <h2>Frequently asked</h2>
+        </div>
+
+        <div class="faq-container">
+            <details class="faq-item">
+                <summary>What sizes are available?</summary>
+                <p>Sizes range from S to XXL, subject to product availability.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>What is the price range?</summary>
+                <p>Products are generally priced between ₹300 and ₹800.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>How can I place an order?</summary>
+                <p>You can browse products and contact the store through WhatsApp to confirm your order.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>What payment methods are accepted?</summary>
+                <p>UPI, Paytm, FamPay and cards, subject to the store's confirmation.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Is delivery available?</summary>
+                <p>The store has delivery arrangements. Contact the store to confirm details.</p>
+            </details>
+        </div>
+    </section>
+<!-- PAYMENT & DELIVERY -->
+<section class="payment-section" id="payment">
+
+    <div class="section-heading">
+        <p class="eyebrow">SHOP WITH EASE</p>
+        <h2>Payment & Delivery</h2>
+    </div>
+
+    <div class="payment-grid">
+
+        <div class="payment-card">
+            <h3>Payment options</h3>
+            <p>Choose a convenient payment method when confirming your order.</p>
+
+            <div class="payment-tags">
+                <span>UPI</span>
+                <span>Paytm</span>
+                <span>FamPay</span>
+                <span>Cards</span>
+            </div>
+        </div>
+
+        <div class="payment-card">
+            <h3>Campus delivery</h3>
+            <p>Delivery arrangements are available on campus.
+               Connect with the store to confirm your order and delivery details.</p>
+        </div>
+
+        <div class="payment-card">
+            <h3>Order assistance</h3>
+            <p>Need help choosing a size or checking availability?
+               Reach out to the store before placing your order.</p>
+        </div>
+
+    </div>
+
+</section>
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+        <p class="eyebrow">LET'S GET YOU SHOPPING</p>
+        <h2>Found your favourite?</h2>
+        <p>Check availability and connect with us to place your order.</p>
+
+        <a href="#" class="primary-button" id="whatsapp-button">
+            Order on WhatsApp →
+        </a>
+
+        <p class="contact-note">
+            IIM Sambalpur Campus
+        </p>
+    </section>
+
+    <!-- Cart Panel -->
+    <aside id="cart-panel" class="cart-panel hidden">
+        <div class="cart-header">
+            <h2>Your Bag</h2>
+            <button onclick="toggleCart()" class="close-cart">×</button>
+        </div>
+
+        <div id="cart-items"></div>
+
+        <p id="cart-total">Total: ₹0</p>
+
+        <button class="primary-button" onclick="checkout()">
+            Checkout on WhatsApp
+        </button>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#home" class="logo">10 <span>SHADES</span></a>
+        <p>Campus fashion. Your style. Your shades.</p>
+        <p>Made for the IIM Sambalpur campus community.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
