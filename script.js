@@ -12,7 +12,7 @@ const products = [
         price: 499,
         sizes: ["S", "M", "L", "XL", "XXL"],
         stock: "available",
-        image: "images/hero.jpg"
+        image: "hero.jpg"
     },
     {
         id: 2,
@@ -21,7 +21,7 @@ const products = [
         price: 799,
         sizes: ["S", "M", "L", "XL"],
         stock: "low",
-        image: "images/Unisex Hoodie.jpg"
+        image: "Unisex Hoodie.jpg"
     },
     {
         id: 3,
@@ -30,7 +30,7 @@ const products = [
         price: 599,
         sizes: ["S", "M", "L", "XL", "XXL"],
         stock: "available",
-        image: "images/merch.jpg"
+        image: "merch.jpg"
     },
     {
         id: 4,
@@ -39,7 +39,7 @@ const products = [
         price: 350,
         sizes: ["S", "M", "L"],
         stock: "unavailable",
-        image: "images/souvenir.jpg"
+        image: "souvenir.jpg"
     },
     {
         id: 5,
@@ -48,7 +48,7 @@ const products = [
         price: 699,
         sizes: ["S", "M", "L", "XL", "XXL"],
         stock: "available",
-        image: "images/sweatshirt.jpg"
+        image: "sweatshirt.jpg"
     },
     {
         id: 6,
@@ -57,7 +57,7 @@ const products = [
         price: 399,
         sizes: ["S", "M", "L", "XL"],
         stock: "available",
-        image: "images/essential tee.jpg"
+        image: "essential tee.jpg"
     },
     {
         id: 7,
